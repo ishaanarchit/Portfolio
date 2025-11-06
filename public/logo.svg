@@ -1,0 +1,9 @@
+<svg width="500" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="200" fill="#E50914"/>
+  <text x="250" y="120" font-family="'Bebas Neue', Arial" font-size="80" font-weight="bold" fill="white" text-anchor="middle">
+    ISHAAN
+  </text>
+  <text x="250" y="170" font-family="'Bebas Neue', Arial" font-size="40" fill="white" text-anchor="middle">
+    ARCHIT
+  </text>
+</svg>

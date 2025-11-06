@@ -1,0 +1,109 @@
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: #ffffff;
+}
+
+.page-header {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #E50914, #ff4757);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-subtitle {
+  font-size: 1.25rem;
+  color: #b3b3b3;
+}
+
+.page-content {
+  margin-top: 2rem;
+}
+
+.placeholder-box {
+  background: linear-gradient(135deg, rgba(47, 47, 47, 0.8), rgba(20, 20, 20, 0.9));
+  border: 2px solid rgba(229, 9, 20, 0.3);
+  border-radius: 12px;
+  padding: 3rem;
+  margin-bottom: 2rem;
+}
+
+.placeholder-box h2 {
+  font-size: 2rem;
+  color: #E50914;
+  margin-bottom: 1rem;
+}
+
+.placeholder-box p {
+  font-size: 1.125rem;
+  color: #e5e5e5;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.placeholder-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.placeholder-list li {
+  padding: 0.75rem 0 0.75rem 2rem;
+  position: relative;
+  color: #b3b3b3;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.placeholder-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #E50914;
+  font-size: 1.2rem;
+}
+
+.placeholder-note {
+  background: rgba(229, 9, 20, 0.1);
+  border-left: 4px solid #E50914;
+  padding: 1rem 1.5rem;
+  margin-top: 2rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #e5e5e5;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .placeholder-box {
+    padding: 2rem;
+  }
+
+  .placeholder-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .placeholder-box p {
+    font-size: 1rem;
+  }
+}

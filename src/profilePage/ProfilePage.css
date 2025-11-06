@@ -1,0 +1,137 @@
+.profile-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem;
+  background: linear-gradient(135deg, rgba(20, 20, 20, 0.9), rgba(47, 47, 47, 0.6));
+  border-radius: 12px;
+  border-left: 5px solid;
+  margin-bottom: 3rem;
+}
+
+.profile-avatar-large {
+  flex-shrink: 0;
+}
+
+.profile-avatar-large img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.profile-description {
+  font-size: 1.25rem;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+.profile-error {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.profile-error h1 {
+  font-size: 2rem;
+  color: #E50914;
+  margin-bottom: 1.5rem;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background-color: #E50914;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.back-link:hover {
+  background-color: #b20710;
+}
+
+.profile-sections {
+  margin-top: 3rem;
+}
+
+.profile-sections h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.sections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.section-card {
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(47, 47, 47, 0.8), rgba(20, 20, 20, 0.9));
+  border-radius: 8px;
+  border: 2px solid transparent;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.section-card:hover {
+  border-color: #E50914;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.3);
+}
+
+.section-card h3 {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.section-card p {
+  color: #b3b3b3;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .profile-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .profile-avatar-large img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-title {
+    font-size: 2rem;
+  }
+
+  .profile-description {
+    font-size: 1rem;
+  }
+
+  .sections-grid {
+    grid-template-columns: 1fr;
+  }
+}

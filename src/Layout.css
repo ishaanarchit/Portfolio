@@ -1,0 +1,15 @@
+.layout {
+  min-height: 100vh;
+  background-color: #141414;
+}
+
+.layout-content {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .layout-content {
+    padding: 1rem;
+  }
+}

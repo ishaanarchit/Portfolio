@@ -1,0 +1,35 @@
+[
+  {
+    "issuer": "Scrum Alliance",
+    "title": "Certified ScrumMaster® (CSM)",
+    "issued": "Mar 2025",
+    "expires": "Mar 2027",
+    "credentialId": "D205582",
+    "image": "/certs/csm.svg",
+    "url": "https://www.scrumalliance.org/"
+  },
+  {
+    "issuer": "PMI",
+    "title": "Certified Associate in Project Management (CAPM)®",
+    "issued": "Feb 2025",
+    "expires": "Feb 2028",
+    "credentialId": "PMI-CAPM",
+    "image": "/certs/capm.svg",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "issuer": "Harvard University",
+    "title": "CS50: Python Programming",
+    "issued": "Aug 2024",
+    "image": "/certs/harvard-cs50-python.svg",
+    "url": "https://cs50.harvard.edu/certificates/<YOUR_ID>"
+  },
+  {
+    "issuer": "Google",
+    "title": "Data Analytics Specialization",
+    "issued": "Apr 2024",
+    "credentialId": "7KBFZW862N8",
+    "image": "/certs/google-data-analytics.svg",
+    "url": "https://www.coursera.org/account/accomplishments/<YOUR_ID>"
+  }
+]

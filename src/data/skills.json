@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Frontend",
+    "items": ["React", "TypeScript", "Next.js", "Tailwind CSS", "HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "category": "Backend",
+    "items": ["Node.js", "Python", "Prisma", "PostgreSQL", "REST APIs", "Vercel"]
+  },
+  {
+    "category": "Tools & Others",
+    "items": ["Git", "GitHub", "VS Code", "Figma", "Agile/Scrum", "Project Management"]
+  },
+  {
+    "category": "Data & Analytics",
+    "items": ["SQL", "Data Analysis", "Google Analytics", "Enterprise Architecture"]
+  }
+]

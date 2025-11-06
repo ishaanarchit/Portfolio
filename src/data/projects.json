@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Class Announcer",
+    "tagline": "Next.js + Vercel Postgres + Resend",
+    "stack": ["Next.js","TypeScript","Tailwind","Prisma","Postgres"],
+    "links": { "demo": "https://ishaan-classannouncer.vercel.app/", "repo": "https://github.com/<MY_GH>/class-announcer" },
+    "thumbnail": "/thumbs/class-announcer.svg",
+    "cover": "/thumbs/class-announcer-cover.png"
+  },
+  {
+    "title": "Air India EA",
+    "tagline": "Enterprise architecture research project",
+    "stack": ["EA","Diagrams","Analytics"],
+    "links": { "demo": "#", "repo": "#" },
+    "thumbnail": "/thumbs/air-india-ea.svg",
+    "cover": "/thumbs/air-india-ea-cover.png"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "developer",
+    "name": "Developer",
+    "avatar": "💻",
+    "color": "#E50914",
+    "description": "View technical projects and code"
+  },
+  {
+    "id": "recruiter",
+    "name": "Recruiter",
+    "avatar": "👔",
+    "color": "#0071eb",
+    "description": "View resume and experience"
+  },
+  {
+    "id": "visitor",
+    "name": "Visitor",
+    "avatar": "👋",
+    "color": "#5500d9",
+    "description": "Explore the portfolio"
+  },
+  {
+    "id": "friend",
+    "name": "Friend",
+    "avatar": "🎮",
+    "color": "#00c9a7",
+    "description": "See personal interests"
+  }
+]

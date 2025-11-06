@@ -1,0 +1,46 @@
+.netflix-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #141414;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.netflix-title {
+  font-family: 'Bebas Neue', Arial, sans-serif;
+  font-size: 6rem;
+  font-weight: 700;
+  color: #E50914;
+  letter-spacing: 0.2em;
+  text-align: center;
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeIn 0.5s forwards ease-in;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate.netflix-title {
+  animation: zoomOut 3s forwards ease-in-out;
+}
+
+@keyframes zoomOut {
+  0%,
+  80% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
